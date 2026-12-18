@@ -1,4 +1,5 @@
 # nano4k
+<img width="2160" height="1350" alt="image" src="https://github.com/user-attachments/assets/0bcab789-c437-423e-b230-7328d9abf77c" />
 
 A local desktop app for generating **4K and 8K images** with Google's Nano Banana models
 via the Gemini Interactions API (default: Nano Banana Pro, `gemini-3-pro-image`; 8K via
