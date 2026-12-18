@@ -1,0 +1,12 @@
+{
+  "id": "v1_fixture_text_only",
+  "model": "gemini-3-pro-image",
+  "object": "interaction",
+  "status": "completed",
+  "steps": [
+    {
+      "type": "model_output",
+      "content": [{ "type": "text", "text": "I'm not able to create that image. Could you give me more detail about the scene?" }]
+    }
+  ]
+}

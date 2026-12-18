@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-18T15:01:45Z",
+  "id": "v1_fixture_interaction_id",
+  "model": "gemini-3-pro-image",
+  "object": "interaction",
+  "status": "completed",
+  "steps": [
+    {
+      "type": "thought",
+      "signature": "c2lnbmF0dXJl",
+      "summary": [{ "type": "text", "text": "**Composing the scene** Planning a fox in snow..." }]
+    },
+    {
+      "type": "model_output",
+      "content": [
+        { "type": "text", "text": "Here is your fox." },
+        { "type": "image", "mime_type": "image/png", "data": "REPLACED_IN_TEST" }
+      ]
+    }
+  ],
+  "updated": "2026-12-18T15:02:31Z",
+  "usage": {
+    "total_input_tokens": 12,
+    "total_output_tokens": 2000,
+    "total_thought_tokens": 388,
+    "total_tokens": 2400
+  }
+}

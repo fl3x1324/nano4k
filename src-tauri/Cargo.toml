@@ -1,0 +1,45 @@
+[package]
+name = "nano4k"
+version = "0.1.0"
+description = "Local 4K image generation with Google's Nano Banana models"
+authors = ["nano4k contributors"]
+edition = "2021"
+rust-version = "1.85"
+
+[lib]
+name = "nano4k_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["protocol-asset"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-clipboard-manager = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["time", "fs", "rt", "macros"] }
+thiserror = "2"
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+uuid = { version = "1", features = ["v4"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
+crc32fast = "1"
+dirs = "6"
+keyring = { version = "3", features = ["apple-native", "windows-native", "sync-secret-service", "crypto-rust"] }
+
+[dev-dependencies]
+wiremock = "0.6"
+tempfile = "3"
+tokio = { version = "1", features = ["full"] }
+png = "0.17"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

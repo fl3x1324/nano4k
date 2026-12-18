@@ -1,0 +1,8 @@
+{
+  "id": "v1_fixture_failed",
+  "model": "gemini-3-pro-image",
+  "object": "interaction",
+  "status": "failed",
+  "steps": [],
+  "errors": [{ "code": "image_prohibited_content", "message": "The generated image was blocked by safety filters." }]
+}
